@@ -11,6 +11,6 @@ let package = Package(
     targets: [
         // Targets are the basic building blocks of a package, defining a module or a test suite.
         // Targets can depend on other targets in this package and products from dependencies.
-        .binaryTarget(name: "DarockUI", url: "https://github.com/darock-studio/darockui/releases/download/1.0.3/DarockUI.xcframework.zip", checksum: "45885ead614593dd25a8c07b6c76f00820e12d13d3583c37ece596a999cadf60")
+        .binaryTarget(name: "DarockUI", url: "https://github.com/darock-studio/darockui/releases/download/1.0.4/DarockUI.xcframework.zip", checksum: "d1283c6bf62a50b3091c1ad37e5a33c294e5fba5e246c5744d5b387f6e859641")
     ]
 )
